@@ -1,0 +1,2 @@
+Welcome to the cloudmeet wiki!
+This wiki was created for the CloudMeet project members to share their thoughts, learnings, understandings, questions and make contributions/answers to questions/issues raised. Members are free to add to the wiki. Issues/topics cover DevOps/Cloud Engineering across all the major Cloud ecosystems like AWS, Azure or GCP. You can post things concerning the tools like GitHub, JIRA, Confluence, Bitbucket, CI/CP pipelining, etc.
